@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:28:33.767741+00:00",
+  "generated_at": "2026-12-09T23:45:46.691214+00:00",
   "hkd_rate": 7.8,
   "analysis_model": "",
   "cards": [
@@ -16,19 +16,19 @@
           "price_usd": 280.0,
           "price_hkd": 2184.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 305.0,
           "price_hkd": 2379.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 1077.69,
           "price_hkd": 8405.98,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -46,19 +46,19 @@
           "price_usd": 322.5,
           "price_hkd": 2515.5,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 273.93,
           "price_hkd": 2136.65,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 488.37,
           "price_hkd": 3809.29,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -76,19 +76,19 @@
           "price_usd": 750.0,
           "price_hkd": 5850.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 787.48,
           "price_hkd": 6142.34,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 2078.36,
           "price_hkd": 16211.21,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -106,19 +106,19 @@
           "price_usd": 1683.46,
           "price_hkd": 13130.99,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 1826.0,
           "price_hkd": 14242.8,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 3282.22,
           "price_hkd": 25601.32,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -136,19 +136,19 @@
           "price_usd": 1950.0,
           "price_hkd": 15210.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 2362.5,
           "price_hkd": 18427.5,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 3962.5,
           "price_hkd": 30907.5,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -166,19 +166,19 @@
           "price_usd": 322.57,
           "price_hkd": 2516.05,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 467.5,
           "price_hkd": 3646.5,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 1699.99,
           "price_hkd": 13259.92,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -196,19 +196,19 @@
           "price_usd": 225.28,
           "price_hkd": 1757.18,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 329.12,
           "price_hkd": 2567.14,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 1072.67,
           "price_hkd": 8366.83,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -226,19 +226,19 @@
           "price_usd": 124.02,
           "price_hkd": 967.36,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 191.25,
           "price_hkd": 1491.75,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 784.97,
           "price_hkd": 6122.77,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -256,19 +256,19 @@
           "price_usd": 37.99,
           "price_hkd": 296.32,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 67.26,
           "price_hkd": 524.63,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 237.25,
           "price_hkd": 1850.55,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -283,22 +283,22 @@
       "image_url": "https://images.pokemontcg.io/sm11/217_hires.png",
       "grades": {
         "raw": {
-          "price_usd": 152.75,
-          "price_hkd": 1191.45,
+          "price_usd": 160.83,
+          "price_hkd": 1254.47,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
-          "price_usd": 216.25,
-          "price_hkd": 1686.75,
+          "price_usd": 213.75,
+          "price_hkd": 1667.25,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 804.01,
           "price_hkd": 6271.28,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -316,19 +316,19 @@
           "price_usd": 106.6,
           "price_hkd": 831.48,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 99.12,
           "price_hkd": 773.14,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 311.77,
           "price_hkd": 2431.81,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -346,19 +346,19 @@
           "price_usd": 242.81,
           "price_hkd": 1893.92,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 334.34,
           "price_hkd": 2607.85,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 1230.85,
           "price_hkd": 9600.63,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -376,19 +376,19 @@
           "price_usd": 130.0,
           "price_hkd": 1014.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 151.9,
           "price_hkd": 1184.82,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 428.47,
           "price_hkd": 3342.07,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -406,19 +406,19 @@
           "price_usd": 18.59,
           "price_hkd": 145.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 39.99,
           "price_hkd": 311.92,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 356.2,
           "price_hkd": 2778.36,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
@@ -436,19 +436,19 @@
           "price_usd": 157.77,
           "price_hkd": 1230.61,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa9": {
           "price_usd": 599.0,
           "price_hkd": 4672.2,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         },
         "psa10": {
           "price_usd": 1566.64,
           "price_hkd": 12219.79,
           "source": "PriceCharting",
-          "timestamp": "2026-12-09T10:28:06.245250+00:00"
+          "timestamp": "2026-12-09T23:45:15.527111+00:00"
         }
       },
       "analysis": null
