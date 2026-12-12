@@ -77638,5 +77638,365 @@
     "price_usd": 1566.64,
     "price_hkd": 12219.79,
     "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "charizard-ex-151-sir-en",
+    "grade": "raw",
+    "price_usd": 285.6,
+    "price_hkd": 2227.68,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "charizard-ex-151-sir-en",
+    "grade": "psa9",
+    "price_usd": 303.57,
+    "price_hkd": 2367.85,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "charizard-ex-151-sir-en",
+    "grade": "psa10",
+    "price_usd": 1077.69,
+    "price_hkd": 8405.98,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "charizard-ex-151-sar-jp",
+    "grade": "raw",
+    "price_usd": 320.0,
+    "price_hkd": 2496.0,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "charizard-ex-151-sar-jp",
+    "grade": "psa9",
+    "price_usd": 277.55,
+    "price_hkd": 2164.89,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "charizard-ex-151-sar-jp",
+    "grade": "psa10",
+    "price_usd": 489.61,
+    "price_hkd": 3818.96,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "pikachu-grey-felt-hat-085-en",
+    "grade": "raw",
+    "price_usd": 764.79,
+    "price_hkd": 5965.36,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "pikachu-grey-felt-hat-085-en",
+    "grade": "psa9",
+    "price_usd": 794.94,
+    "price_hkd": 6200.53,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "pikachu-grey-felt-hat-085-en",
+    "grade": "psa10",
+    "price_usd": 2121.32,
+    "price_hkd": 16546.3,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "umbreon-vmax-alt-en",
+    "grade": "raw",
+    "price_usd": 1650.0,
+    "price_hkd": 12870.0,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "umbreon-vmax-alt-en",
+    "grade": "psa9",
+    "price_usd": 1849.5,
+    "price_hkd": 14426.1,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "umbreon-vmax-alt-en",
+    "grade": "psa10",
+    "price_usd": 3212.5,
+    "price_hkd": 25057.5,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "umbreon-vmax-hr-jp",
+    "grade": "raw",
+    "price_usd": 1950.0,
+    "price_hkd": 15210.0,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "umbreon-vmax-hr-jp",
+    "grade": "psa9",
+    "price_usd": 2406.0,
+    "price_hkd": 18766.8,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "umbreon-vmax-hr-jp",
+    "grade": "psa10",
+    "price_usd": 3964.23,
+    "price_hkd": 30920.99,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-alt-art-218-en",
+    "grade": "raw",
+    "price_usd": 322.57,
+    "price_hkd": 2516.05,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-alt-art-218-en",
+    "grade": "psa9",
+    "price_usd": 445.18,
+    "price_hkd": 3472.4,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-alt-art-218-en",
+    "grade": "psa10",
+    "price_usd": 1804.94,
+    "price_hkd": 14078.53,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-alt-art-96-jp",
+    "grade": "raw",
+    "price_usd": 225.28,
+    "price_hkd": 1757.18,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-alt-art-96-jp",
+    "grade": "psa9",
+    "price_usd": 329.12,
+    "price_hkd": 2567.14,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-alt-art-96-jp",
+    "grade": "psa10",
+    "price_usd": 1072.67,
+    "price_hkd": 8366.83,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-35-en",
+    "grade": "raw",
+    "price_usd": 131.94,
+    "price_hkd": 1029.13,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-35-en",
+    "grade": "psa9",
+    "price_usd": 159.9,
+    "price_hkd": 1247.22,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-35-en",
+    "grade": "psa10",
+    "price_usd": 754.26,
+    "price_hkd": 5883.23,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-11-jp",
+    "grade": "raw",
+    "price_usd": 40.84,
+    "price_hkd": 318.55,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-11-jp",
+    "grade": "psa9",
+    "price_usd": 67.58,
+    "price_hkd": 527.12,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-11-jp",
+    "grade": "psa10",
+    "price_usd": 242.5,
+    "price_hkd": 1891.5,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-full-art-217-en",
+    "grade": "raw",
+    "price_usd": 160.83,
+    "price_hkd": 1254.47,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-full-art-217-en",
+    "grade": "psa9",
+    "price_usd": 213.75,
+    "price_hkd": 1667.25,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-full-art-217-en",
+    "grade": "psa10",
+    "price_usd": 804.01,
+    "price_hkd": 6271.28,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-full-art-95-jp",
+    "grade": "raw",
+    "price_usd": 106.6,
+    "price_hkd": 831.48,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-full-art-95-jp",
+    "grade": "psa9",
+    "price_usd": 99.12,
+    "price_hkd": 773.14,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "psyduck-slowpoke-gx-full-art-95-jp",
+    "grade": "psa10",
+    "price_usd": 311.77,
+    "price_hkd": 2431.81,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-rainbow-239-en",
+    "grade": "raw",
+    "price_usd": 242.81,
+    "price_hkd": 1893.92,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-rainbow-239-en",
+    "grade": "psa9",
+    "price_usd": 334.34,
+    "price_hkd": 2607.85,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-rainbow-239-en",
+    "grade": "psa10",
+    "price_usd": 1230.85,
+    "price_hkd": 9600.63,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-rainbow-107-jp",
+    "grade": "raw",
+    "price_usd": 130.0,
+    "price_hkd": 1014.0,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-rainbow-107-jp",
+    "grade": "psa9",
+    "price_usd": 151.9,
+    "price_hkd": 1184.82,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-psyduck-gx-rainbow-107-jp",
+    "grade": "psa10",
+    "price_usd": 428.47,
+    "price_hkd": 3342.07,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-66-en",
+    "grade": "raw",
+    "price_usd": 17.58,
+    "price_hkd": 137.12,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-66-en",
+    "grade": "psa9",
+    "price_usd": 39.99,
+    "price_hkd": 311.92,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-66-en",
+    "grade": "psa10",
+    "price_usd": 355.81,
+    "price_hkd": 2775.32,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-28-lp-jp",
+    "grade": "raw",
+    "price_usd": 157.77,
+    "price_hkd": 1230.61,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-28-lp-jp",
+    "grade": "psa9",
+    "price_usd": 599.0,
+    "price_hkd": 4672.2,
+    "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-12T05:29:47.677017+00:00",
+    "card_id": "slowpoke-28-lp-jp",
+    "grade": "psa10",
+    "price_usd": 1566.64,
+    "price_hkd": 12219.79,
+    "source": "PriceCharting"
   }
 ]
