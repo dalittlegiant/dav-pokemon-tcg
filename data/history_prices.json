@@ -87358,5 +87358,13 @@
     "price_usd": 1525.25,
     "price_hkd": 11896.95,
     "source": "PriceCharting"
+  },
+  {
+    "timestamp": "2026-12-21T18:20:06.385824+00:00",
+    "card_id": "psyduck-slowpoke-gx-full-art-217-en",
+    "grade": "raw",
+    "price_usd": 166.0,
+    "price_hkd": 1294.8,
+    "source": "PriceCharting"
   }
 ]
