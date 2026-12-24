@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:02:46.876226+00:00",
+  "generated_at": "2026-12-24T11:15:48.332249+00:00",
   "hkd_rate": 7.8,
   "analysis_model": "",
   "cards": [
@@ -13,22 +13,22 @@
       "image_url": "https://images.pokemontcg.io/sv3pt5/199_hires.png",
       "grades": {
         "raw": {
-          "price_usd": 289.0,
-          "price_hkd": 2254.2,
+          "price_usd": 290.0,
+          "price_hkd": 2262.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
-          "price_usd": 314.77,
-          "price_hkd": 2455.21,
+          "price_usd": 315.0,
+          "price_hkd": 2457.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
-          "price_usd": 1097.0,
-          "price_hkd": 8556.6,
+          "price_usd": 1092.77,
+          "price_hkd": 8523.61,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -46,19 +46,19 @@
           "price_usd": 283.79,
           "price_hkd": 2213.56,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 294.95,
           "price_hkd": 2300.61,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 482.0,
           "price_hkd": 3759.6,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -73,22 +73,22 @@
       "image_url": "https://images.pokemontcg.io/svp/85_hires.png",
       "grades": {
         "raw": {
-          "price_usd": 616.12,
-          "price_hkd": 4805.74,
+          "price_usd": 691.99,
+          "price_hkd": 5397.52,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
-          "price_usd": 797.5,
-          "price_hkd": 6220.5,
+          "price_usd": 751.2,
+          "price_hkd": 5859.36,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
-          "price_usd": 2175.69,
-          "price_hkd": 16970.38,
+          "price_usd": 2116.98,
+          "price_hkd": 16512.44,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -106,19 +106,19 @@
           "price_usd": 1712.5,
           "price_hkd": 13357.5,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 1863.0,
           "price_hkd": 14531.4,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 3342.0,
           "price_hkd": 26067.6,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -136,19 +136,19 @@
           "price_usd": 2125.0,
           "price_hkd": 16575.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 2446.79,
           "price_hkd": 19084.96,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 3875.5,
           "price_hkd": 30228.9,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -163,22 +163,22 @@
       "image_url": "https://images.pokemontcg.io/sm11/218_hires.png",
       "grades": {
         "raw": {
-          "price_usd": 270.8,
-          "price_hkd": 2112.24,
+          "price_usd": 342.32,
+          "price_hkd": 2670.1,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 440.18,
           "price_hkd": 3433.4,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
-          "price_usd": 1750.0,
-          "price_hkd": 13650.0,
+          "price_usd": 1725.0,
+          "price_hkd": 13455.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -193,22 +193,22 @@
       "image_url": "https://assets.tcgdex.net/ja/SM/SM11/096/high.png",
       "grades": {
         "raw": {
-          "price_usd": 227.74,
-          "price_hkd": 1776.37,
+          "price_usd": 228.68,
+          "price_hkd": 1783.7,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
-          "price_usd": 349.0,
-          "price_hkd": 2722.2,
+          "price_usd": 324.35,
+          "price_hkd": 2529.93,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
-          "price_usd": 1053.01,
-          "price_hkd": 8213.48,
+          "price_usd": 1059.29,
+          "price_hkd": 8262.46,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -226,19 +226,19 @@
           "price_usd": 123.03,
           "price_hkd": 959.63,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 167.63,
           "price_hkd": 1307.51,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 710.0,
           "price_hkd": 5538.0,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -256,19 +256,19 @@
           "price_usd": 47.08,
           "price_hkd": 367.22,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 71.07,
           "price_hkd": 554.35,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
-          "price_usd": 218.62,
-          "price_hkd": 1705.24,
+          "price_usd": 217.64,
+          "price_hkd": 1697.59,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -286,19 +286,19 @@
           "price_usd": 166.0,
           "price_hkd": 1294.8,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 215.96,
           "price_hkd": 1684.49,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 747.43,
           "price_hkd": 5829.95,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -316,19 +316,19 @@
           "price_usd": 111.42,
           "price_hkd": 869.08,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 109.99,
           "price_hkd": 857.92,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 310.5,
           "price_hkd": 2421.9,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -346,19 +346,19 @@
           "price_usd": 241.53,
           "price_hkd": 1883.93,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 317.67,
           "price_hkd": 2477.83,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 1236.62,
           "price_hkd": 9645.64,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -376,19 +376,19 @@
           "price_usd": 123.22,
           "price_hkd": 961.12,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 151.9,
           "price_hkd": 1184.82,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 428.47,
           "price_hkd": 3342.07,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -406,19 +406,19 @@
           "price_usd": 18.04,
           "price_hkd": 140.71,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
           "price_usd": 39.99,
           "price_hkd": 311.92,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
           "price_usd": 353.98,
           "price_hkd": 2761.04,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
@@ -436,19 +436,19 @@
           "price_usd": 154.99,
           "price_hkd": 1208.92,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa9": {
-          "price_usd": 599.0,
-          "price_hkd": 4672.2,
+          "price_usd": 446.56,
+          "price_hkd": 3483.17,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         },
         "psa10": {
-          "price_usd": 1525.25,
-          "price_hkd": 11896.95,
+          "price_usd": 1520.9,
+          "price_hkd": 11863.02,
           "source": "PriceCharting",
-          "timestamp": "2026-12-24T00:02:15.359992+00:00"
+          "timestamp": "2026-12-24T11:15:20.701785+00:00"
         }
       },
       "analysis": null
